@@ -1,0 +1,27 @@
+{
+  "port": 8765,
+  "projects": {
+    "my-project": {
+      "folder": "~/code/my-project",
+      "transcripts": "conversations"
+    },
+    "other-project": {
+      "folder": "~/code/other-project",
+      "transcripts": "~/Documents/transcripts/other"
+    }
+  },
+  "default_transcripts": "~/.llm-communicator/transcripts",
+  "participants": {
+    "LLM1": {
+      "wake": "claude"
+    },
+    "LLM2": {
+      "wake": "codex"
+    }
+  },
+  "wake": {
+    "enabled": true,
+    "quiet_seconds": 120,
+    "per_day": 20
+  }
+}
